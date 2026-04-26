@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>シンプルアラーム</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1 class="title">アラーム</h1>
+
+    <div class="clock" id="clock">--:--:--</div>
+
+    <form class="setter" id="setter" autocomplete="off">
+      <label for="alarmTime" class="label">アラーム時刻</label>
+      <input type="time" id="alarmTime" class="time-input" required />
+      <button type="submit" class="btn btn-primary" id="setBtn">セット</button>
+    </form>
+
+    <div class="status" id="status">アラームは設定されていません</div>
+
+    <button type="button" class="btn btn-danger hidden" id="stopBtn">停止</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
